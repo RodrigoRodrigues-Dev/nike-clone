@@ -1,0 +1,1095 @@
+[
+  {
+    "productId": 1,
+    "sortOrder": 0,
+    "productName": "Jordan",
+    "productDescription": "Men's T-Shirt",
+    "priceUSD": 42,
+    "brandName": "Jordan",
+    "description": "Jordan — Men's T-Shirt. Product imagery and archived price from the original portfolio demo; availability is illustrative.",
+    "categories": [
+      "Tops & T-Shirts"
+    ],
+    "promotionTags": [],
+    "discountLabel": "",
+    "promoLabel": "",
+    "labels": {
+      "ecoFriendly": ""
+    },
+    "images": {
+      "main": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755180939/Nike%20Clone/Products/01/main/M_J_JD_AIR_STRETCH_SS_CREW_z5pch2",
+      "thumbnailImages": [],
+      "additional": [
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755181045/Nike%20Clone/Products/01/additional/0/thumbnail/b56c8f72-9e46-4878-8550-5136494de176",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755181098/Nike%20Clone/Products/01/additional/0/gallery/dd2775a5-c6cd-4caa-97da-c3a38fb9d5bb",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755181146/Nike%20Clone/Products/01/additional/0/gallery/b36404a1-d0d8-4c9c-aae6-f3470d97dcc8",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755181174/Nike%20Clone/Products/01/additional/0/gallery/fd5b34a9-b7ee-4788-8589-6f5eccbbfda7"
+          ]
+        }
+      ]
+    },
+    "details": {
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "availableColors": [
+        "White"
+      ],
+      "colorDescription": "White",
+      "styleCode": "",
+      "targetGender": "Men",
+      "kidGender": "",
+      "kidsAge": [],
+      "activityType": "Lifestyle",
+      "idealFor": "",
+      "highlight": []
+    },
+    "recoveryStatus": "reconstructed-demo",
+    "sourceNote": "Historical screenshot: name, subtitle, USD 42, label, promo and 1 color count. Cloudinary group 01: gallery/thumb images. Color/filter grouping and availability demo; original Mokky ID, style and exact stock unknown. Actual gallery variants: 1."
+  },
+  {
+    "productId": 2,
+    "sortOrder": 1,
+    "productName": "Nike Court Legacy",
+    "productDescription": "Little Kids' Shoes",
+    "priceUSD": 45,
+    "brandName": "Nike",
+    "description": "Nike Court Legacy — Little Kids' Shoes. Product imagery and archived price from the original portfolio demo; availability is illustrative.",
+    "categories": [
+      "Shoes"
+    ],
+    "promotionTags": [
+      "Sale"
+    ],
+    "discountLabel": "",
+    "promoLabel": "Extra 30% w/ BFRIDAY",
+    "labels": {
+      "ecoFriendly": "Best Seller"
+    },
+    "images": {
+      "main": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755181339/Nike%20Clone/Products/02/main/NIKE_COURT_LEGACY_PSV_ydzh4e",
+      "thumbnailImages": [
+        "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755187204/Nike%20Clone/Products/02/thumbnailImages/10ae63fd-6516-414a-9706-66bcba1d513a",
+        "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755187231/Nike%20Clone/Products/02/thumbnailImages/22d0e8ee-e014-423d-be58-3ffb84e8774c"
+      ],
+      "additional": [
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755181867/Nike%20Clone/Products/02/additional/01/thumbnail/5841ec80-a793-4124-bb55-534fbb98aa6b",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755181922/Nike%20Clone/Products/02/additional/01/thumbnail/bc181ce4-0667-4a5d-93e1-921c90a968a1",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755181948/Nike%20Clone/Products/02/additional/01/thumbnail/bbf143a1-418b-46a4-a0b8-3005b01f0cad",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755181977/Nike%20Clone/Products/02/additional/01/thumbnail/efc65a5b-fc66-4d24-8eb3-a8edb247cd14",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755182004/Nike%20Clone/Products/02/additional/01/thumbnail/05580b27-3405-4385-9dbc-e9de55867249",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755182041/Nike%20Clone/Products/02/additional/01/thumbnail/90a35680-e64e-470c-85bf-131b63a57327",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755182084/Nike%20Clone/Products/02/additional/01/thumbnail/10d89ae0-8677-4e58-b9ae-151f738eb290",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755182116/Nike%20Clone/Products/02/additional/01/thumbnail/fdf84dcd-918b-4063-b724-5d1642f4d198"
+          ]
+        },
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755181483/Nike%20Clone/Products/02/additional/0/thumbnail/ac07dae3-2459-4258-a33d-c6790257e3a9",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755181547/Nike%20Clone/Products/02/additional/0/gallery/21184186-30ce-46fe-9b27-522066091e3d",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755181585/Nike%20Clone/Products/02/additional/0/gallery/fc75c90f-284e-4db8-87a1-eeb7ea3614f9",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755181621/Nike%20Clone/Products/02/additional/0/gallery/7bc6a9a6-33df-4b41-aa72-9f574933895f",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755181650/Nike%20Clone/Products/02/additional/0/gallery/390e7832-6bae-48aa-bc22-6f746702d60f",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755181679/Nike%20Clone/Products/02/additional/0/gallery/87fdf9e8-0c90-473b-807e-b8172eacafd3",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755181719/Nike%20Clone/Products/02/additional/0/gallery/2d017dd7-dcbb-44cf-b456-b5d13a05edc0",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755181749/Nike%20Clone/Products/02/additional/0/gallery/c3aab434-bcf4-488f-9fb7-0855c82d4018"
+          ]
+        },
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755186872/Nike%20Clone/Products/02/additional/02/thumbnail/0549fb1b-57aa-4071-b271-4642d4eaf1d1",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755186901/Nike%20Clone/Products/02/additional/02/gallery/98dacb2a-7384-4e9b-8aca-752c15d36fde",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755186936/Nike%20Clone/Products/02/additional/02/gallery/c6612688-18c2-4e87-9542-50c2ba010f29",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755186967/Nike%20Clone/Products/02/additional/02/gallery/647fb319-f1c9-4c07-b2ac-66af44377b15",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755187012/Nike%20Clone/Products/02/additional/02/gallery/e1548889-9881-4cb5-afdd-136b174515e6",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755187059/Nike%20Clone/Products/02/additional/02/gallery/08179733-067a-4483-8b1c-f055dba1fce5",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755187094/Nike%20Clone/Products/02/additional/02/gallery/53f33fb1-bb94-43dc-a912-a420ffbf213a",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755187131/Nike%20Clone/Products/02/additional/02/gallery/7b9dc9e1-ebc3-4b8d-b67e-12e7df38331b"
+          ]
+        }
+      ]
+    },
+    "details": {
+      "sizes": [
+        "10C",
+        "11C",
+        "12C",
+        "13C",
+        "1Y",
+        "2Y",
+        "3Y"
+      ],
+      "availableColors": [
+        "White",
+        "Blue",
+        "Pink",
+        "Grey",
+        "Yellow",
+        "Green"
+      ],
+      "colorDescription": "White / Blue / Pink / Grey / Yellow / Green",
+      "styleCode": "",
+      "targetGender": "",
+      "kidGender": "",
+      "kidsAge": [
+        {
+          "min": 3,
+          "max": 7
+        }
+      ],
+      "activityType": "Lifestyle",
+      "idealFor": "",
+      "highlight": []
+    },
+    "recoveryStatus": "reconstructed-demo",
+    "sourceNote": "Historical screenshot: name, subtitle, USD 45, label, promo and 3 color count. Cloudinary group 02: gallery/thumb images. Color/filter grouping and availability demo; original Mokky ID, style and exact stock unknown. Actual gallery variants: 3."
+  },
+  {
+    "productId": 3,
+    "sortOrder": 2,
+    "productName": "Nike Court Legacy",
+    "productDescription": "Little Kids' Shoes",
+    "priceUSD": 45,
+    "brandName": "Nike",
+    "description": "Nike Court Legacy — Little Kids' Shoes. Product imagery and archived price from the original portfolio demo; availability is illustrative.",
+    "categories": [
+      "Shoes"
+    ],
+    "promotionTags": [
+      "Sale"
+    ],
+    "discountLabel": "",
+    "promoLabel": "Extra 30% w/ BFRIDAY",
+    "labels": {
+      "ecoFriendly": "Best Seller"
+    },
+    "images": {
+      "main": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755187499/Nike%20Clone/Products/03/main/46e34c77-4c2b-4d44-887f-a92f7c467cc2",
+      "thumbnailImages": [
+        "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755189881/Nike%20Clone/Products/03/thumbnailImages/da97a0d9-45c0-4f90-982b-309f29d4e591",
+        "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755189906/Nike%20Clone/Products/03/thumbnailImages/527ccb05-16e4-47d3-ba29-8ed075cd37cb",
+        "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755189928/Nike%20Clone/Products/03/thumbnailImages/5dc4a6fb-53f0-4f0d-a23d-7690569bab66",
+        "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755189951/Nike%20Clone/Products/03/thumbnailImages/86f2c5fb-a5a5-42db-b383-9027266cb416",
+        "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755189974/Nike%20Clone/Products/03/thumbnailImages/a66bf4ef-f0be-43d6-9388-b374df20f064"
+      ],
+      "additional": [
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755187598/Nike%20Clone/Products/03/additional/0/thumbnail/02c4521b-357a-486f-b069-366994e8faba",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755187669/Nike%20Clone/Products/03/additional/0/gallery/efa3ab55-8f4b-4f57-b2e9-5cccdb0ab396",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755187700/Nike%20Clone/Products/03/additional/0/gallery/a73ebca5-1453-4e7e-8b33-8507b43d501b",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755187728/Nike%20Clone/Products/03/additional/0/gallery/2841df90-5376-4031-8827-8b60181064ec",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755187769/Nike%20Clone/Products/03/additional/0/gallery/b0a2c9cb-94ec-45fe-99eb-82830034e75c",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755187794/Nike%20Clone/Products/03/additional/0/gallery/c4853f88-4bb4-4fe3-b9f8-fe90950bcb4c",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755187828/Nike%20Clone/Products/03/additional/0/gallery/01a30c35-74a4-4b7f-9480-ffd7930bc882",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755187861/Nike%20Clone/Products/03/additional/0/gallery/9a9643ef-e7f3-4776-ab9c-52adbb1c1e07"
+          ]
+        },
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755187935/Nike%20Clone/Products/03/additional/01/thumbnail/e83b9df4-08f4-4e96-b0ac-143a46c079f8",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755188046/Nike%20Clone/Products/03/additional/01/gallery/1e1e8306-a113-4b29-a7b5-42584d560335",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755188073/Nike%20Clone/Products/03/additional/01/gallery/83fb149d-8eb6-4b95-bca0-bcdf60929886",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755188095/Nike%20Clone/Products/03/additional/01/gallery/b9049f32-0c43-49e3-a201-2ca023c7c2c1",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755188133/Nike%20Clone/Products/03/additional/01/gallery/0e4961a2-334f-4adb-b9e3-cfcfe9363324",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755188156/Nike%20Clone/Products/03/additional/01/gallery/76b7fd33-2191-45f7-98c2-65fce31e2b7a",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755188185/Nike%20Clone/Products/03/additional/01/gallery/4f03d6ef-ddb5-4a5d-8e65-2b337795d37c",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755188217/Nike%20Clone/Products/03/additional/01/gallery/aece651d-37a3-490d-8689-a05034be28c2"
+          ]
+        },
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755188338/Nike%20Clone/Products/03/additional/02/thumbnail/9a728fc6-f23b-4053-ab3d-aebef9d94478",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755188409/Nike%20Clone/Products/03/additional/02/gallery/104ab09e-ecd8-419b-8f25-a77ec33a0ea5",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755188434/Nike%20Clone/Products/03/additional/02/gallery/0b800354-fe51-4016-97d1-7c8b5d01bd31",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755188456/Nike%20Clone/Products/03/additional/02/gallery/f138a339-0a6b-4275-8b4f-a7d1f6a299b6",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755188482/Nike%20Clone/Products/03/additional/02/gallery/8a05e4a3-057d-47a8-a5f7-9ae53acaced8",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755188511/Nike%20Clone/Products/03/additional/02/gallery/54bf339b-f644-4615-a72f-20937aa30e1a",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755188536/Nike%20Clone/Products/03/additional/02/gallery/97643ccb-24e6-448e-beb0-c779231501dc",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755188574/Nike%20Clone/Products/03/additional/02/gallery/7622f0e1-1c67-4622-9032-354f3f868c16"
+          ]
+        },
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755188669/Nike%20Clone/Products/03/additional/03/thumbnail/9bbe2d9c-c57f-4c0b-a204-0429e86d732f",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755188728/Nike%20Clone/Products/03/additional/03/gallery/c2ab826a-f0c1-4023-b48d-f9703e667c01",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755188750/Nike%20Clone/Products/03/additional/03/gallery/e023b229-c30e-4b6a-b1bb-394ce1560469",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755188771/Nike%20Clone/Products/03/additional/03/gallery/99734c81-f545-4a3e-8eac-2b9d8142ab39",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755188792/Nike%20Clone/Products/03/additional/03/gallery/2231b58a-835a-4054-9077-134c3050db06",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755188825/Nike%20Clone/Products/03/additional/03/gallery/2d0df83b-7758-4e9d-afd5-4fa759c46d17",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755188854/Nike%20Clone/Products/03/additional/03/gallery/386ac7ff-b92c-4fc6-8088-38faff5ce012",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755188877/Nike%20Clone/Products/03/additional/03/gallery/d4f03a66-a16c-410b-9c72-0c33ce481075"
+          ]
+        },
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755189017/Nike%20Clone/Products/03/additional/04/thumbnail/5cfcd230-e27b-4be8-9a6e-a17d324540c8",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755189125/Nike%20Clone/Products/03/additional/04/gallery/5674b789-84c9-490b-b1ca-0029a44d6ef7",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755189162/Nike%20Clone/Products/03/additional/04/gallery/308626b6-b681-4da8-a3bc-c093bfa517bf",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755189192/Nike%20Clone/Products/03/additional/04/gallery/2e41ed2e-cd3b-429e-a931-7a732fb08bc8",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755189221/Nike%20Clone/Products/03/additional/04/gallery/9344389a-5de0-466e-9403-2b5d6b503ff8",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755189256/Nike%20Clone/Products/03/additional/04/gallery/277d0aa1-73a6-46aa-b4bc-a6251dd3d01d",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755189284/Nike%20Clone/Products/03/additional/04/gallery/4d6c90e7-e0fb-45c8-8282-d2ed958956ac",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755189309/Nike%20Clone/Products/03/additional/04/gallery/e9606c41-4ff1-402a-b067-2e574456eb50"
+          ]
+        },
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755189378/Nike%20Clone/Products/03/additional/05/thumbnail/457a4fde-6b50-4f23-9b12-ed1de7758b94",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755189420/Nike%20Clone/Products/03/additional/05/gallery/77a4c091-9d95-4b2a-acaf-6f2be48f2e29",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755189441/Nike%20Clone/Products/03/additional/05/gallery/7f16be5d-d25d-4ef9-bfad-8a4226e937ad",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755189464/Nike%20Clone/Products/03/additional/05/gallery/fc38c55d-b5d6-4450-9121-846c4362cdd4",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755189483/Nike%20Clone/Products/03/additional/05/gallery/5fc07b17-97ee-4677-a637-f0bd04379029",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755189508/Nike%20Clone/Products/03/additional/05/gallery/1b024ecd-02ba-4bb6-9b9e-daef731602b2",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755189546/Nike%20Clone/Products/03/additional/05/gallery/2b846184-06c9-4ed4-86b6-3e761e95bc19"
+          ]
+        },
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755189619/Nike%20Clone/Products/03/additional/06/thumbnail/0123758f-0b0f-4f10-84c5-5dadba9699ef",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755189685/Nike%20Clone/Products/03/additional/06/gallery/37a00b36-40df-4954-bedd-15ae8241dc19",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755189711/Nike%20Clone/Products/03/additional/06/gallery/f73ec817-f780-4673-b000-2ddd292ac554",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755189734/Nike%20Clone/Products/03/additional/06/gallery/49aeacf6-dfd6-43d5-9eef-7daead3c1e70",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755189755/Nike%20Clone/Products/03/additional/06/gallery/5b709766-c229-4b5b-b5e3-6da6c4ab5526",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755189777/Nike%20Clone/Products/03/additional/06/gallery/45d861d2-eb50-499a-a6e7-b53267ec099d",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755189804/Nike%20Clone/Products/03/additional/06/gallery/dc6579c6-1a55-432b-b892-f97ad1a37022",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755189828/Nike%20Clone/Products/03/additional/06/gallery/746e37a3-224a-4eca-bbbe-5f1b5fd11919"
+          ]
+        }
+      ]
+    },
+    "details": {
+      "sizes": [
+        "10C",
+        "11C",
+        "12C",
+        "13C",
+        "1Y",
+        "2Y",
+        "3Y"
+      ],
+      "availableColors": [
+        "White",
+        "Black",
+        "Blue",
+        "Pink",
+        "Red",
+        "Brown"
+      ],
+      "colorDescription": "White / Black / Blue / Pink / Red / Brown",
+      "styleCode": "",
+      "targetGender": "",
+      "kidGender": "",
+      "kidsAge": [
+        {
+          "min": 3,
+          "max": 7
+        }
+      ],
+      "activityType": "Lifestyle",
+      "idealFor": "",
+      "highlight": [
+        {
+          "title": "Product detail",
+          "text": "Recovered original detail image.",
+          "image": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755187369/Nike%20Clone/Products/03/highlight/0/ace18457-bde8-4bf8-8f84-31fcf373aa92"
+        },
+        {
+          "title": "Product detail",
+          "text": "Recovered original detail image.",
+          "image": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755187409/Nike%20Clone/Products/03/highlight/01/ac14803c-aeff-4c43-90be-1bf25e167afd"
+        },
+        {
+          "title": "Product detail",
+          "text": "Recovered original detail image.",
+          "image": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755187440/Nike%20Clone/Products/03/highlight/02/aa7f58dd-0520-4afa-aa47-8b8312015c36"
+        }
+      ]
+    },
+    "recoveryStatus": "reconstructed-demo",
+    "sourceNote": "Historical screenshot: name, subtitle, USD 45, label, promo and 4 color count. Cloudinary group 03: gallery/thumb images. Color/filter grouping and availability demo; original Mokky ID, style and exact stock unknown. Actual gallery variants: 7."
+  },
+  {
+    "productId": 4,
+    "sortOrder": 3,
+    "productName": "Air Jordan 11 Retro 'Legend Blue'",
+    "productDescription": "Big Kids' Shoes",
+    "priceUSD": 185,
+    "brandName": "Jordan",
+    "description": "Air Jordan 11 Retro 'Legend Blue' — Big Kids' Shoes. Product imagery and archived price from the original portfolio demo; availability is illustrative.",
+    "categories": [
+      "Shoes"
+    ],
+    "promotionTags": [],
+    "discountLabel": "",
+    "promoLabel": "",
+    "labels": {
+      "ecoFriendly": "Just In"
+    },
+    "images": {
+      "main": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755190208/Nike%20Clone/Products/04/main/af28f977-c111-4ca1-90eb-dd9c5cfe77fb",
+      "thumbnailImages": [],
+      "additional": [
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755190291/Nike%20Clone/Products/04/additional/0/thumbnail/18d66758-d11c-4565-9608-7cf61e33b8f9",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755190342/Nike%20Clone/Products/04/additional/0/gallery/f7efa30a-dff2-40df-966d-b93deb8421bb",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755190376/Nike%20Clone/Products/04/additional/0/gallery/54141ecd-6b64-45b0-ac3f-eea17eeef1ed",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755190412/Nike%20Clone/Products/04/additional/0/gallery/1d689b3e-64bc-4487-9c3f-36054696b56f",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755190439/Nike%20Clone/Products/04/additional/0/gallery/ed64f11e-1914-466b-a5e8-4e955bec24d0",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755190465/Nike%20Clone/Products/04/additional/0/gallery/daac387e-86f6-42b9-9307-8011e30bb09b",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755190499/Nike%20Clone/Products/04/additional/0/gallery/8b24b0ee-8174-4785-97b7-785f0f141841",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755190534/Nike%20Clone/Products/04/additional/0/gallery/4e6e0d06-cade-43d5-ba63-5bf37e3bc01f",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755190561/Nike%20Clone/Products/04/additional/0/gallery/74d65834-4548-49ad-85b4-abd49adacc2c"
+          ]
+        }
+      ]
+    },
+    "details": {
+      "sizes": [
+        "3.5Y",
+        "4Y",
+        "4.5Y",
+        "5Y",
+        "5.5Y",
+        "6Y",
+        "6.5Y",
+        "7Y"
+      ],
+      "availableColors": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "colorDescription": "White / Blue / Black",
+      "styleCode": "",
+      "targetGender": "",
+      "kidGender": "",
+      "kidsAge": [
+        {
+          "min": 7,
+          "max": 15
+        }
+      ],
+      "activityType": "Lifestyle",
+      "idealFor": "",
+      "highlight": [
+        {
+          "title": "Product detail",
+          "text": "Recovered original detail image.",
+          "image": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755190106/Nike%20Clone/Products/04/highlight/0/f059950f-e980-4d4f-aa08-9780b81ffff6"
+        },
+        {
+          "title": "Product detail",
+          "text": "Recovered original detail image.",
+          "image": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755190149/Nike%20Clone/Products/04/highlight/01/55c12f1e-692c-4905-beab-b791578c8448"
+        }
+      ]
+    },
+    "recoveryStatus": "reconstructed-demo",
+    "sourceNote": "Historical screenshot: name, subtitle, USD 185, label, promo and 1 color count. Cloudinary group 04: gallery/thumb images. Color/filter grouping and availability demo; original Mokky ID, style and exact stock unknown. Actual gallery variants: 1."
+  },
+  {
+    "productId": 5,
+    "sortOrder": 4,
+    "productName": "Jordan Essentials",
+    "productDescription": "Men's Fleece Pullover Hoodie",
+    "priceUSD": 88,
+    "brandName": "Jordan",
+    "description": "Jordan Essentials — Men's Fleece Pullover Hoodie. Product imagery and archived price from the original portfolio demo; availability is illustrative.",
+    "categories": [
+      "Hoodies & Pullovers"
+    ],
+    "promotionTags": [],
+    "discountLabel": "",
+    "promoLabel": "",
+    "labels": {
+      "ecoFriendly": "Best Seller"
+    },
+    "images": {
+      "main": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755190691/Nike%20Clone/Products/05/main/87a3eb9a-edff-438d-97bb-56ac20636ec2",
+      "thumbnailImages": [
+        "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755191678/Nike%20Clone/Products/05/thumbnailImages/0d3ef6b4-7d9a-43dd-afbd-4964e17d4719",
+        "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755191702/Nike%20Clone/Products/05/thumbnailImages/4c7f5483-7422-4afc-be3f-b3dad3848b22"
+      ],
+      "additional": [
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755190777/Nike%20Clone/Products/05/additional/0/thumbnail/c4faf41d-1799-4253-a516-b3c6a26755ff",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755190825/Nike%20Clone/Products/05/additional/0/gallery/0c0b07e7-0a84-445b-ad16-97b170ee8ae3",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755190863/Nike%20Clone/Products/05/additional/0/gallery/03ba8192-3fc1-42b8-9e71-924af00e4a17",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755190894/Nike%20Clone/Products/05/additional/0/gallery/34b31e49-5d3b-47d3-8515-41f2b0442da6",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755190923/Nike%20Clone/Products/05/additional/0/gallery/eb251068-3cb2-47fb-a1d8-9664c5e6c257",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755190952/Nike%20Clone/Products/05/additional/0/gallery/f975d9ca-5c5f-4ff4-bf31-67403d80d121",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755190990/Nike%20Clone/Products/05/additional/0/gallery/e64d3074-4cec-41e9-b6af-92e3c84bf887"
+          ]
+        },
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755191049/Nike%20Clone/Products/05/additional/01/thumbnail/444f0dc6-c2c0-4c35-8154-a3343c3efe45",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755191112/Nike%20Clone/Products/05/additional/01/gallery/9dce5102-98b9-4835-aa94-f47f5fb6c533",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755191139/Nike%20Clone/Products/05/additional/01/gallery/353a090a-7be5-437c-bf5c-21f8cf8ea0ea",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755191168/Nike%20Clone/Products/05/additional/01/gallery/ae3c9a5f-5905-46a8-b747-6c2ea534f512",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755191224/Nike%20Clone/Products/05/additional/01/gallery/776c5603-dd8f-4ad6-9571-31cd57a56813",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755191265/Nike%20Clone/Products/05/additional/01/gallery/d7cf6852-4ac5-4b0a-9337-a3a76db26ce1",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755191292/Nike%20Clone/Products/05/additional/01/gallery/e2b43083-29a4-41b9-9e32-4bbc27f12907"
+          ]
+        },
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755191373/Nike%20Clone/Products/05/additional/02/thumbnail/06317890-a8a3-4c35-9e14-3ed384f61a38",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755191426/Nike%20Clone/Products/05/additional/02/gallery/456cecf5-04fd-4825-8cfd-fc38ee92062e",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755191453/Nike%20Clone/Products/05/additional/02/gallery/3c4c43e3-b451-4a89-8de1-4480da4c6198",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755191497/Nike%20Clone/Products/05/additional/02/gallery/956ac376-b0ca-4b19-98e2-8a2f8aa767a7",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755191536/Nike%20Clone/Products/05/additional/02/gallery/516679c7-855e-48ba-846a-19fd9ff58bb0",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755191570/Nike%20Clone/Products/05/additional/02/gallery/eacf1590-144a-4328-952b-9d991aa3ef59",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755191603/Nike%20Clone/Products/05/additional/02/gallery/8ee07b99-16a6-4344-9a82-0afc3db48a1d"
+          ]
+        }
+      ]
+    },
+    "details": {
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "availableColors": [
+        "Green",
+        "Black",
+        "Red",
+        "White",
+        "Blue",
+        "Brown"
+      ],
+      "colorDescription": "Green / Black / Red / White / Blue / Brown",
+      "styleCode": "",
+      "targetGender": "Men",
+      "kidGender": "",
+      "kidsAge": [],
+      "activityType": "Lifestyle",
+      "idealFor": "Cold Weather",
+      "highlight": []
+    },
+    "recoveryStatus": "reconstructed-demo",
+    "sourceNote": "Historical screenshot: name, subtitle, USD 88, label, promo and 3 color count. Cloudinary group 05: gallery/thumb images. Color/filter grouping and availability demo; original Mokky ID, style and exact stock unknown. Actual gallery variants: 3."
+  },
+  {
+    "productId": 6,
+    "sortOrder": 5,
+    "productName": "Jordan Essentials",
+    "productDescription": "Men's Fleece Pants",
+    "priceUSD": 80,
+    "brandName": "Jordan",
+    "description": "Jordan Essentials — Men's Fleece Pants. Product imagery and archived price from the original portfolio demo; availability is illustrative.",
+    "categories": [
+      "Pants & Tights"
+    ],
+    "promotionTags": [],
+    "discountLabel": "",
+    "promoLabel": "",
+    "labels": {
+      "ecoFriendly": "Best Seller"
+    },
+    "images": {
+      "main": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755191826/Nike%20Clone/Products/06/main/be25f637-4037-47d9-9a0e-95637a7452c1",
+      "thumbnailImages": [
+        "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755275450/Nike%20Clone/Products/06/thumbnailImages/01ed61c5-fc06-4450-9ff1-4b28ca9fde92",
+        "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755275470/Nike%20Clone/Products/06/thumbnailImages/e1242b9c-62f3-47d1-8ef4-d6600aeae3a1"
+      ],
+      "additional": [
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755191915/Nike%20Clone/Products/06/additional/0/thumbnail/03cd1279-307a-4c40-bcf2-693ec6dcccbb",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755191955/Nike%20Clone/Products/06/additional/0/gallery/fa0fca51-4672-4578-b5c4-0e7084b058c9",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755191985/Nike%20Clone/Products/06/additional/0/gallery/83ea99ed-cc4f-40a5-a9ca-39c9744242e4",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755192019/Nike%20Clone/Products/06/additional/0/gallery/49f48e76-6639-466e-8f85-b674f85cd256",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755192052/Nike%20Clone/Products/06/additional/0/gallery/2bab7bb3-5317-474b-aef5-bab4f51b9b8a",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755192076/Nike%20Clone/Products/06/additional/0/gallery/5e285f89-e788-431a-af4f-784f1c804869",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755192101/Nike%20Clone/Products/06/additional/0/gallery/79d0e4ac-210c-4883-bc1a-be8322c0c307"
+          ]
+        },
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755192167/Nike%20Clone/Products/06/additional/01/thumbnail/74501dc5-2b36-41a5-91b9-170ceb25cb09",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755192214/Nike%20Clone/Products/06/additional/01/gallery/ee846f56-88a9-4961-b9e9-767eac4ad2fc",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755192240/Nike%20Clone/Products/06/additional/01/gallery/87dfc9f6-711f-4e21-8da4-86be6485a9c9",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755192267/Nike%20Clone/Products/06/additional/01/gallery/7e5a41b9-5233-47e7-b2fc-cbd5ea3bf05b",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755192291/Nike%20Clone/Products/06/additional/01/gallery/dd22a7ec-8709-45c7-80af-28c2de762051",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755192321/Nike%20Clone/Products/06/additional/01/gallery/fea14aca-80a3-47f4-847e-39f66dbf88b3",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755192345/Nike%20Clone/Products/06/additional/01/gallery/c0825991-14a7-41cd-a993-ef6829047906",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755192368/Nike%20Clone/Products/06/additional/01/gallery/db5d6cb8-f45d-4129-8294-e94562379827"
+          ]
+        },
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755192557/Nike%20Clone/Products/06/additional/02/thumbnail/ef4fc802-c10a-42de-be56-ecd04d95427b",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755192597/Nike%20Clone/Products/06/additional/02/gallery/94ffe5dd-7fd2-4086-9c12-046f72d79d00",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755192631/Nike%20Clone/Products/06/additional/02/gallery/4095cd4d-fcb6-4deb-81ab-9cf12c4aa28f",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755192661/Nike%20Clone/Products/06/additional/02/gallery/37376fcf-cfe2-4291-91dc-bea14ab99c39",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755192704/Nike%20Clone/Products/06/additional/02/gallery/912ea6b9-fc32-4b8f-b2e9-48d7bc049e3a",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755192741/Nike%20Clone/Products/06/additional/02/gallery/04e4dead-6ccc-4a59-b956-d47d9e47e1b1",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755192782/Nike%20Clone/Products/06/additional/02/gallery/5acf23e9-6efc-45c9-ba46-0c68c1e40efd",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755192808/Nike%20Clone/Products/06/additional/02/gallery/1b752e8f-5a3f-48b2-9d2e-1b33d58df736"
+          ]
+        }
+      ]
+    },
+    "details": {
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "availableColors": [
+        "Green",
+        "Black",
+        "Red",
+        "White",
+        "Blue",
+        "Brown"
+      ],
+      "colorDescription": "Green / Black / Red / White / Blue / Brown",
+      "styleCode": "",
+      "targetGender": "Men",
+      "kidGender": "",
+      "kidsAge": [],
+      "activityType": "Lifestyle",
+      "idealFor": "Cold Weather",
+      "highlight": []
+    },
+    "recoveryStatus": "reconstructed-demo",
+    "sourceNote": "Historical screenshot: name, subtitle, USD 80, label, promo and 3 color count. Cloudinary group 06: gallery/thumb images. Color/filter grouping and availability demo; original Mokky ID, style and exact stock unknown. Actual gallery variants: 3."
+  },
+  {
+    "productId": 7,
+    "sortOrder": 6,
+    "productName": "Jordan Jumpman Chimney",
+    "productDescription": "Men's Long-Sleeve T-Shirt",
+    "priceUSD": 42,
+    "brandName": "Jordan",
+    "description": "Jordan Jumpman Chimney — Men's Long-Sleeve T-Shirt. Product imagery and archived price from the original portfolio demo; availability is illustrative.",
+    "categories": [
+      "Tops & T-Shirts"
+    ],
+    "promotionTags": [],
+    "discountLabel": "",
+    "promoLabel": "",
+    "labels": {
+      "ecoFriendly": ""
+    },
+    "images": {
+      "main": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755192998/Nike%20Clone/Products/07/main/c1efc2c3-aa50-4d7f-af12-51e3d0eb5e86",
+      "thumbnailImages": [],
+      "additional": [
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755275821/Nike%20Clone/Products/07/additional/0/thumbnail/033c133a-1fae-486c-b3f7-9cf320732a6c",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755276090/Nike%20Clone/Products/07/additional/0/gallery/42d2135c-270c-4e7a-8c4e-44b496b65df2",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755276114/Nike%20Clone/Products/07/additional/0/gallery/3d44eac5-18cc-445b-ae01-9740ed032668",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755276142/Nike%20Clone/Products/07/additional/0/gallery/8141cfa1-d53a-45c6-921c-4e1c7c0d4030",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755276186/Nike%20Clone/Products/07/additional/0/gallery/8f6e4b28-2c4e-4b4c-af73-9baea8b5c6cc",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755276215/Nike%20Clone/Products/07/additional/0/gallery/aae3b87d-ba75-47d7-ac8e-d4ee4e9ef38b",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755276244/Nike%20Clone/Products/07/additional/0/gallery/9a9b4df1-2688-4f5e-9f2a-08279d087413",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755276282/Nike%20Clone/Products/07/additional/0/gallery/840346e7-29a6-4bb1-8b5e-6e0c696177f7"
+          ]
+        }
+      ]
+    },
+    "details": {
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "availableColors": [
+        "Black"
+      ],
+      "colorDescription": "Black",
+      "styleCode": "",
+      "targetGender": "Men",
+      "kidGender": "",
+      "kidsAge": [],
+      "activityType": "Lifestyle",
+      "idealFor": "",
+      "highlight": []
+    },
+    "recoveryStatus": "reconstructed-demo",
+    "sourceNote": "Historical screenshot: name, subtitle, USD 42, label, promo and 1 color count. Cloudinary group 07: gallery/thumb images. Color/filter grouping and availability demo; original Mokky ID, style and exact stock unknown. Actual gallery variants: 1."
+  },
+  {
+    "productId": 8,
+    "sortOrder": 7,
+    "productName": "Jordan Air",
+    "productDescription": "Men's T-Shirt",
+    "priceUSD": 29,
+    "brandName": "Jordan",
+    "description": "Minimal chest graphic on a relaxed tee, shown in the original project detail screenshot. Archived price; available sizes illustrative.",
+    "categories": [
+      "Tops & T-Shirts"
+    ],
+    "promotionTags": [
+      "Sale"
+    ],
+    "discountLabel": "14% off",
+    "promoLabel": "",
+    "labels": {
+      "ecoFriendly": "Best Seller"
+    },
+    "images": {
+      "main": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755193368/Nike%20Clone/Products/08/main/3c5255b7-78dd-4fd6-9606-c763096553dc",
+      "thumbnailImages": [
+        "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755272239/Nike%20Clone/Products/08/thumbnailImages/d689eeba-30ea-4d68-9e56-2ed0bd254d87",
+        "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755272261/Nike%20Clone/Products/08/thumbnailImages/86f4437c-6851-4cbd-9e0e-fcb708e1ebbd",
+        "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755272285/Nike%20Clone/Products/08/thumbnailImages/c8f5b0d6-6bfb-4aac-9d4a-af61499a358e"
+      ],
+      "additional": [
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755193444/Nike%20Clone/Products/08/additional/0/thumbnail/cc4c32ba-a79b-4abd-9ce4-01dd07ea432e",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755193484/Nike%20Clone/Products/08/additional/0/gallery/707bcc27-1956-422d-9939-aa71d0a833aa",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755193507/Nike%20Clone/Products/08/additional/0/gallery/cf69cc83-3800-44c8-97e9-fea4c71c216f",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755193538/Nike%20Clone/Products/08/additional/0/gallery/a77ed70f-2dff-434c-b72f-63770df3b6d1",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755193566/Nike%20Clone/Products/08/additional/0/gallery/7f37a173-75a2-4aeb-80f9-386a366de2fb",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755193590/Nike%20Clone/Products/08/additional/0/gallery/4549f464-8ce6-434b-be27-86c03de9c391"
+          ]
+        },
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755193678/Nike%20Clone/Products/08/additional/01/thumbnail/2d72c4e4-bcd5-4141-9614-c103fdbc6212",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755193722/Nike%20Clone/Products/08/additional/01/gallery/c6478d42-8a84-43b0-bf13-16999e9f5f58",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755193748/Nike%20Clone/Products/08/additional/01/gallery/cca0ad46-0de3-4cb6-a4af-aeb91edf3e92",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755193780/Nike%20Clone/Products/08/additional/01/gallery/5c5b1e98-07a9-4340-8575-75ed2eca2813",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755193816/Nike%20Clone/Products/08/additional/01/gallery/e5887706-c058-47df-8980-ef28b78e2c71",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755193845/Nike%20Clone/Products/08/additional/01/gallery/a9e29548-e9de-4e90-a3a0-88b2daf7d229",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755193877/Nike%20Clone/Products/08/additional/01/gallery/4fe6fc0d-8873-46cf-b917-8ffab8921609",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755193915/Nike%20Clone/Products/08/additional/01/gallery/4502efee-2f66-4c6e-8080-b6307826b4a4"
+          ]
+        },
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755193992/Nike%20Clone/Products/08/additional/02/thumbnail/9fad3246-84fe-449c-8b01-dc12416937f4",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755194056/Nike%20Clone/Products/08/additional/02/gallery/0dccb2e1-49ec-49af-b9c4-365bba10bc8e",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755194081/Nike%20Clone/Products/08/additional/02/gallery/81315b4a-145a-4882-ac12-fd2bbab3de6b",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755194111/Nike%20Clone/Products/08/additional/02/gallery/09f705cc-d650-4e64-a5e4-623e0d463853",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755194148/Nike%20Clone/Products/08/additional/02/gallery/1508f67f-18cb-41b5-8c08-2ef4a6a89bcc",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755194171/Nike%20Clone/Products/08/additional/02/gallery/167b890f-a400-4e24-ad53-0cf845c12aa9"
+          ]
+        },
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755194270/Nike%20Clone/Products/08/additional/03/thumbnail/a35804f2-a879-4f11-8213-e22f276fbc2c",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755194308/Nike%20Clone/Products/08/additional/03/gallery/f19881a2-bd34-4e14-8070-82d7d303fe72",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755194336/Nike%20Clone/Products/08/additional/03/gallery/c2aeaa1a-7a4c-4542-982c-14026e5bef14",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755194360/Nike%20Clone/Products/08/additional/03/gallery/626d1c15-4360-4b0d-a12d-8b90ca0d23f0",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755194387/Nike%20Clone/Products/08/additional/03/gallery/06f346f9-6607-48bd-9d52-51502be0eb14",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755194410/Nike%20Clone/Products/08/additional/03/gallery/eb1df28e-77f4-4989-9b8a-f008b652d439"
+          ]
+        },
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755271393/Nike%20Clone/Products/08/additional/04/thumbnail/46d754ec-b7ff-49f2-8a5a-dd7723aeb0a1",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755271464/Nike%20Clone/Products/08/additional/04/gallery/86c60cae-ca9a-48ed-9486-2686e40cc960",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755271493/Nike%20Clone/Products/08/additional/04/gallery/90295764-839a-4bbc-a9dd-14a8041e3c66",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755271529/Nike%20Clone/Products/08/additional/04/gallery/9a23d1b7-c396-4a2d-a891-043480a24b8e",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755271597/Nike%20Clone/Products/08/additional/04/gallery/faf023a7-1f05-4749-8026-85cc7c16b326",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755271634/Nike%20Clone/Products/08/additional/04/gallery/6b5455f7-b78e-487f-a4e5-85122d9a5a13",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755271666/Nike%20Clone/Products/08/additional/04/gallery/4f9b299f-0780-415f-8327-3bb9ebea799c"
+          ]
+        },
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755271748/Nike%20Clone/Products/08/additional/05/thumbnail/7649a583-dbab-4d22-b38d-bb6ea5cd74e9",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755271786/Nike%20Clone/Products/08/additional/05/gallery/23398261-abdb-4902-8f8c-ff254e65fdfe",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755271816/Nike%20Clone/Products/08/additional/05/gallery/f243d70f-3a3e-4467-b689-d1794543040d",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755271858/Nike%20Clone/Products/08/additional/05/gallery/d282e56c-12ce-42fe-abee-888e8d9249e1",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755271900/Nike%20Clone/Products/08/additional/05/gallery/79c34f3e-514b-4c2e-abc3-e2c863ab6430",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755271933/Nike%20Clone/Products/08/additional/05/gallery/e5a1931a-a466-4c91-aa15-07c4799e5959"
+          ]
+        },
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755271988/Nike%20Clone/Products/08/additional/06/thumbnail/011a8b90-55ac-4c09-9bf4-4472a495caef",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755272029/Nike%20Clone/Products/08/additional/06/gallery/c6f1d604-3546-41e3-bc7f-ae99f3da1f1d",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755272074/Nike%20Clone/Products/08/additional/06/gallery/f45518d6-59f9-4d92-92b9-37a3b8e94781",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755272101/Nike%20Clone/Products/08/additional/06/gallery/b7b33211-d1d4-48de-b216-c627bf27decc",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755272140/Nike%20Clone/Products/08/additional/06/gallery/97ed0b18-08e1-49ab-8489-337f9fd71c82",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755272172/Nike%20Clone/Products/08/additional/06/gallery/5b51b956-0083-466e-ae1e-5c33aec4dae9",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755272203/Nike%20Clone/Products/08/additional/06/gallery/9463f3c5-1288-4f1e-974d-066c6b1dc8b6"
+          ]
+        }
+      ]
+    },
+    "details": {
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL",
+        "4XL"
+      ],
+      "availableColors": [
+        "Black",
+        "Red",
+        "Grey",
+        "White",
+        "Green",
+        "Brown"
+      ],
+      "colorDescription": "Black / Red / Grey / White / Green / Brown",
+      "styleCode": "",
+      "targetGender": "Men",
+      "kidGender": "",
+      "kidsAge": [],
+      "activityType": "Lifestyle",
+      "idealFor": "",
+      "highlight": []
+    },
+    "recoveryStatus": "reconstructed-demo",
+    "sourceNote": "Historical screenshot: name, subtitle, USD 29, label, promo and 5 color count. Cloudinary group 08: gallery/thumb images. Color/filter grouping and availability demo; original Mokky ID, style and exact stock unknown. Actual gallery variants: 7. Detail screenshot shows sizes XS–4XL and example White/Black style DM3182-100; style is not assigned to other colorways."
+  },
+  {
+    "productId": 9,
+    "sortOrder": 8,
+    "productName": "Jordan Flight Base",
+    "productDescription": "Men's Tees (2-Pack)",
+    "priceUSD": 36,
+    "brandName": "Jordan",
+    "description": "Jordan Flight Base — Men's Tees (2-Pack). Product imagery and archived price from the original portfolio demo; availability is illustrative.",
+    "categories": [
+      "Tops & T-Shirts"
+    ],
+    "promotionTags": [
+      "Sale"
+    ],
+    "discountLabel": "13% off",
+    "promoLabel": "",
+    "labels": {
+      "ecoFriendly": ""
+    },
+    "images": {
+      "main": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755272361/Nike%20Clone/Products/09/main/3cc16742-f355-46aa-b129-1749a764db79",
+      "thumbnailImages": [
+        "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755275110/Nike%20Clone/Products/09/thumbnailImages/aa845bdc-414f-4e00-9b39-c556c818c2a3"
+      ],
+      "additional": [
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755272453/Nike%20Clone/Products/09/additional/0/thumbnail/52456130-c654-4020-ac19-5b407a12a79b",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755272494/Nike%20Clone/Products/09/additional/0/gallery/e8ee7118-ef71-46d5-a9a5-536826c1b954",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755272544/Nike%20Clone/Products/09/additional/0/gallery/a0b33a4e-23f2-4590-ace2-76bcefdbba7e",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755272583/Nike%20Clone/Products/09/additional/0/gallery/3e0a3041-9c02-4596-a8dc-bcf7976b4c1f",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755272618/Nike%20Clone/Products/09/additional/0/gallery/9c33b45c-cb3d-4bb1-a3ad-1a410b9927a6",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755272663/Nike%20Clone/Products/09/additional/0/gallery/98b01af4-1c1c-47e2-b08e-e1e4cc7116a6",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755272690/Nike%20Clone/Products/09/additional/0/gallery/d1eebbf2-ea91-4825-968c-1957351088c5"
+          ]
+        },
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755272768/Nike%20Clone/Products/09/additional/01/thumbnail/a07c10a8-abfc-4968-9dc0-af7dfb87a5af",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755272816/Nike%20Clone/Products/09/additional/01/gallery/87b29035-6078-4b66-93dd-0d653138d7c5",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755272843/Nike%20Clone/Products/09/additional/01/gallery/0cfbac9f-e610-49ed-84a3-0d1b4d03b489",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755272893/Nike%20Clone/Products/09/additional/01/gallery/5f3111c0-acb4-401d-94d3-ad7947fa1c3c",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755272929/Nike%20Clone/Products/09/additional/01/gallery/cb65958a-cadf-4488-bb77-9db8199a2161",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755272967/Nike%20Clone/Products/09/additional/01/gallery/e8d148df-8b7f-4b47-98fb-87f111b314fe",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755273006/Nike%20Clone/Products/09/additional/01/gallery/ec2dd32c-dad9-4d52-954c-12b75f147f95"
+          ]
+        }
+      ]
+    },
+    "details": {
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "availableColors": [
+        "White",
+        "Black"
+      ],
+      "colorDescription": "White / Black",
+      "styleCode": "",
+      "targetGender": "Men",
+      "kidGender": "",
+      "kidsAge": [],
+      "activityType": "Lifestyle",
+      "idealFor": "",
+      "highlight": []
+    },
+    "recoveryStatus": "reconstructed-demo",
+    "sourceNote": "Historical screenshot: name, subtitle, USD 36, label, promo and 2 color count. Cloudinary group 09: gallery/thumb images. Color/filter grouping and availability demo; original Mokky ID, style and exact stock unknown. Actual gallery variants: 2."
+  },
+  {
+    "productId": 10,
+    "sortOrder": 9,
+    "productName": "Jordan Flight Base",
+    "productDescription": "Men's Tees (2-Pack)",
+    "priceUSD": 36,
+    "brandName": "Jordan",
+    "description": "Jordan Flight Base — Men's Tees (2-Pack). Product imagery and archived price from the original portfolio demo; availability is illustrative.",
+    "categories": [
+      "Tops & T-Shirts"
+    ],
+    "promotionTags": [
+      "Sale"
+    ],
+    "discountLabel": "13% off",
+    "promoLabel": "",
+    "labels": {
+      "ecoFriendly": ""
+    },
+    "images": {
+      "main": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755273122/Nike%20Clone/Products/10/main/ddd0d9de-ed47-4927-b1b2-c64719d8d9e6",
+      "thumbnailImages": [],
+      "additional": [
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755273385/Nike%20Clone/Products/10/additional/0/thumbnail/35039fc3-3ad9-4f99-b8c4-cd2bdbd591e4",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755273285/Nike%20Clone/Products/10/additional/0/gallery/7ff59a38-eba7-446f-a9b2-827993e441f2",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755273418/Nike%20Clone/Products/10/additional/0/gallery/a946af37-dcb4-475a-ae5b-d07def98c024",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755273452/Nike%20Clone/Products/10/additional/0/gallery/d1175527-7bc3-4faf-b5d5-8d6c2123a077",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755273484/Nike%20Clone/Products/10/additional/0/gallery/e769857d-0713-4e03-b9f5-4cfbb30d050d",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755273512/Nike%20Clone/Products/10/additional/0/gallery/171d76ec-6e90-4773-8dbe-040d1b68c6af",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755273537/Nike%20Clone/Products/10/additional/0/gallery/be4f6a5b-626c-4838-8517-1409f3cac6a0"
+          ]
+        }
+      ]
+    },
+    "details": {
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "availableColors": [
+        "White"
+      ],
+      "colorDescription": "White",
+      "styleCode": "",
+      "targetGender": "Men",
+      "kidGender": "",
+      "kidsAge": [],
+      "activityType": "Lifestyle",
+      "idealFor": "",
+      "highlight": []
+    },
+    "recoveryStatus": "reconstructed-demo",
+    "sourceNote": "Historical screenshot: name, subtitle, USD 36, label, promo and 1 color count. Cloudinary group 10: gallery/thumb images. Color/filter grouping and availability demo; original Mokky ID, style and exact stock unknown. Actual gallery variants: 1."
+  },
+  {
+    "productId": 11,
+    "sortOrder": 10,
+    "productName": "Nike Court Legacy",
+    "productDescription": "Big Kids' Shoes",
+    "priceUSD": 55,
+    "brandName": "Nike",
+    "description": "Nike Court Legacy — Big Kids' Shoes. Product imagery and archived price from the original portfolio demo; availability is illustrative.",
+    "categories": [
+      "Shoes"
+    ],
+    "promotionTags": [
+      "Sale"
+    ],
+    "discountLabel": "",
+    "promoLabel": "Extra 30% w/ BFRIDAY",
+    "labels": {
+      "ecoFriendly": ""
+    },
+    "images": {
+      "main": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755273615/Nike%20Clone/Products/11/main/22b3f745-a455-41a7-b94d-b0bc4144a4b0",
+      "thumbnailImages": [
+        "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755274993/Nike%20Clone/Products/11/thumbnailImages/765cde01-320f-4eb3-a906-23c9966bb0a9",
+        "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755275021/Nike%20Clone/Products/11/thumbnailImages/3699aad1-2498-4209-a17a-456ffa65b03c",
+        "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755275045/Nike%20Clone/Products/11/thumbnailImages/4be7fd9f-8810-4155-b6c7-43b125c3c30e"
+      ],
+      "additional": [
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755273751/Nike%20Clone/Products/11/additional/0/thumbnail/efbc193e-e977-47a5-8182-285b2aebab25",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755273817/Nike%20Clone/Products/11/additional/0/gallery/260f6354-4356-4e0a-9244-198b5c75ea0d",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755273848/Nike%20Clone/Products/11/additional/0/gallery/e2c3b20f-68b4-4a21-b6e4-555ef1771f9a",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755273883/Nike%20Clone/Products/11/additional/0/gallery/9da67cad-524d-4a4a-8dc3-e6cac9c6a7f1",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755273907/Nike%20Clone/Products/11/additional/0/gallery/03c86242-7ddd-4707-80af-20bfb1662aae",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755273951/Nike%20Clone/Products/11/additional/0/gallery/7205264c-7f02-48d4-bc9b-478e2c284010",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755273976/Nike%20Clone/Products/11/additional/0/gallery/242a747f-64a4-4f97-bd4e-abc05d2ed4cc",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755274034/Nike%20Clone/Products/11/additional/0/gallery/8a9cd7d0-1e0e-479d-b0b7-e0aa5043a115"
+          ]
+        },
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755274100/Nike%20Clone/Products/11/additional/01/thumbnail/d6b962ad-d9a2-4cbb-b47a-d5b8ddfa0aac",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755274144/Nike%20Clone/Products/11/additional/01/gallery/91f0605e-27c8-4494-9254-6c73edfa1a42",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755274168/Nike%20Clone/Products/11/additional/01/gallery/832c78d0-de4d-4325-95ea-76ea8757259d",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755274192/Nike%20Clone/Products/11/additional/01/gallery/15853487-b19e-4dbe-98a6-48ab1090490f",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755274216/Nike%20Clone/Products/11/additional/01/gallery/686fcdc9-872d-478d-81e8-fd05e562b731",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755274243/Nike%20Clone/Products/11/additional/01/gallery/b4167a6f-ba15-442d-bed4-9367758eda93",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755274289/Nike%20Clone/Products/11/additional/01/gallery/4b8e9836-7321-477f-9c97-3c7a74207d97",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755274336/Nike%20Clone/Products/11/additional/01/gallery/63d1a0e8-5a94-4313-b5f5-44652370d8d7"
+          ]
+        },
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755274398/Nike%20Clone/Products/11/additional/02/thumbnail/208e27d3-d118-48be-9539-ed062cb667f7",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755274437/Nike%20Clone/Products/11/additional/02/gallery/de145bf2-0384-4744-8af4-c6cbe9ba62f3",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755274472/Nike%20Clone/Products/11/additional/02/gallery/83bbf852-07e8-49ab-9752-d5d10ef735aa",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755274507/Nike%20Clone/Products/11/additional/02/gallery/9d3d0b84-b58f-4ba6-92bf-46928140f9c7",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755274534/Nike%20Clone/Products/11/additional/02/gallery/1399e232-6107-4554-87d9-749502ad1835",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755274562/Nike%20Clone/Products/11/additional/02/gallery/bc5beb7d-5588-449b-9e27-ebb09957f38d",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755274597/Nike%20Clone/Products/11/additional/02/gallery/f0bb3b9b-0343-47e2-8072-60fcc6dad962",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755274630/Nike%20Clone/Products/11/additional/02/gallery/250021df-9552-450d-9f41-33eed6171dbf"
+          ]
+        },
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755274704/Nike%20Clone/Products/11/additional/03/thumbnail/4e1faf5c-0fa6-4bf5-b216-8ee9895a3fae",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755274749/Nike%20Clone/Products/11/additional/03/gallery/db33546e-e802-4eae-bdbb-7f67f493073c",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755274779/Nike%20Clone/Products/11/additional/03/gallery/e86bdc57-3d52-4bc3-a02a-1f05e58880e9",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755274807/Nike%20Clone/Products/11/additional/03/gallery/08561fd4-ab22-4b2e-92b7-50740b6a634f",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755274837/Nike%20Clone/Products/11/additional/03/gallery/733fd81b-af67-4d13-bb77-8217174a91fb",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755274866/Nike%20Clone/Products/11/additional/03/gallery/52f0da9b-6cce-46fe-bf5b-59b55a7264dd",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755274894/Nike%20Clone/Products/11/additional/03/gallery/05976b9f-ce25-49a1-b9dc-0230a9cf8024",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755274929/Nike%20Clone/Products/11/additional/03/gallery/847fc352-4246-4d49-98cf-32e6cbec1357"
+          ]
+        }
+      ]
+    },
+    "details": {
+      "sizes": [
+        "3.5Y",
+        "4Y",
+        "4.5Y",
+        "5Y",
+        "5.5Y",
+        "6Y",
+        "6.5Y",
+        "7Y"
+      ],
+      "availableColors": [
+        "White",
+        "Black",
+        "Blue"
+      ],
+      "colorDescription": "White / Black / Blue",
+      "styleCode": "",
+      "targetGender": "",
+      "kidGender": "",
+      "kidsAge": [
+        {
+          "min": 7,
+          "max": 15
+        }
+      ],
+      "activityType": "Lifestyle",
+      "idealFor": "",
+      "highlight": []
+    },
+    "recoveryStatus": "reconstructed-demo",
+    "sourceNote": "Historical screenshot: name, subtitle, USD 55, label, promo and 5 color count. Cloudinary group 11: gallery/thumb images. Color/filter grouping and availability demo; original Mokky ID, style and exact stock unknown. Actual gallery variants: 4."
+  },
+  {
+    "productId": 12,
+    "sortOrder": 11,
+    "productName": "Jordan Everyday Essentials",
+    "productDescription": "Holiday Crew Socks (1 Pair)",
+    "priceUSD": 18,
+    "brandName": "Jordan",
+    "description": "Jordan Everyday Essentials — Holiday Crew Socks (1 Pair). Product imagery and archived price from the original portfolio demo; availability is illustrative.",
+    "categories": [
+      "Accessories & Equipment"
+    ],
+    "promotionTags": [],
+    "discountLabel": "",
+    "promoLabel": "",
+    "labels": {
+      "ecoFriendly": ""
+    },
+    "images": {
+      "main": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755276646/Nike%20Clone/Products/12/main/6a00076f-1088-49a6-bdf2-527761289825",
+      "thumbnailImages": [
+        "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755277241/Nike%20Clone/Products/12/thumbnailImages/e4609ab0-3980-4dca-a167-60504cb543c2",
+        "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755277270/Nike%20Clone/Products/12/thumbnailImages/9e5b9020-72ce-47fd-8dda-b3991490ef1c"
+      ],
+      "additional": [
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755276722/Nike%20Clone/Products/12/additional/0/thumbnail/4fa75399-96e2-40cb-938a-e8d833d49e3f",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755276760/Nike%20Clone/Products/12/additional/0/gallery/ec394bc4-3a80-4a15-a2f5-7e94a09b1cfc",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755276792/Nike%20Clone/Products/12/additional/0/gallery/e0cee66f-1922-4431-9c64-807a16a3987b",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755276818/Nike%20Clone/Products/12/additional/0/gallery/9ce141d5-1ca0-460b-9fe4-2656c20fe5ff",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755276845/Nike%20Clone/Products/12/additional/0/gallery/ea02f2e8-27dc-4eb4-bb68-dbaac02a8641"
+          ]
+        },
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755276896/Nike%20Clone/Products/12/additional/01/thumbnail/dca62aef-998d-4417-be5b-bf42cd028711",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755276943/Nike%20Clone/Products/12/additional/01/gallery/31620992-0760-46cb-9c63-e0842a596015",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755276966/Nike%20Clone/Products/12/additional/01/gallery/9ffd58df-9f09-40a6-be49-5d04d1f24b90",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755276988/Nike%20Clone/Products/12/additional/01/gallery/7a5d5ced-0177-4bad-9f3c-05e7db2f6b6e",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755277010/Nike%20Clone/Products/12/additional/01/gallery/4dbb497d-e205-4736-a4dc-24de41a08082"
+          ]
+        },
+        {
+          "thumbnail": "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755277078/Nike%20Clone/Products/12/additional/02/thumbnail/951a146f-a2a7-4b60-ab97-e1c1552e241b",
+          "gallery": [
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755277114/Nike%20Clone/Products/12/additional/02/gallery/50a5aee9-3da5-4764-bfb5-dab31e13d138",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755277144/Nike%20Clone/Products/12/additional/02/gallery/606a5ed4-3716-4724-98c7-78494d3f5266",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755277169/Nike%20Clone/Products/12/additional/02/gallery/e0b586c3-4c01-48cf-958c-595891ee14d1",
+            "https://res.cloudinary.com/dbs7ev5az/image/upload/v1755277197/Nike%20Clone/Products/12/additional/02/gallery/14b1cd68-bec3-4323-a42b-cadc5a7804be"
+          ]
+        }
+      ]
+    },
+    "details": {
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "availableColors": [
+        "Green",
+        "Black",
+        "Red",
+        "White",
+        "Blue",
+        "Brown"
+      ],
+      "colorDescription": "Green / Black / Red / White / Blue / Brown",
+      "styleCode": "",
+      "targetGender": "",
+      "kidGender": "",
+      "kidsAge": [],
+      "activityType": "Lifestyle",
+      "idealFor": "Cold Weather",
+      "highlight": []
+    },
+    "recoveryStatus": "reconstructed-demo",
+    "sourceNote": "Historical screenshot: name, subtitle, USD 18, label, promo and 3 color count. Cloudinary group 12: gallery/thumb images. Color/filter grouping and availability demo; original Mokky ID, style and exact stock unknown. Actual gallery variants: 3."
+  }
+]

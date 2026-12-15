@@ -3,19 +3,20 @@
     <p>No products found.</p>
   </div>
   <div v-else class="products-grid">
-    <UiProductsCard 
-      v-for="item in visibleProducts" 
-      :key="item.productId" 
+    <UiProductsCard
+      v-for="item in visibleProducts"
+      :key="item.productId"
       :mainImage="item.images.main"
-      :title="item.productName" 
-      :message="item.labels.ecoFriendly" 
+      :title="item.productName"
+      :message="item.labels.ecoFriendly"
       :subtitle="item.productDescription"
-      :additional-images="item.images.thumbnailImages" 
-      :colorOptions="`colors ${item.details.availableColors.length}`"
-      :price="`$${item.priceUSD}`" 
-      :promotion="item.discountLabel" 
+      :additional-images="item.images.thumbnailImages"
+      :colorOptions="`colors ${item.images.additional.length}`"
+      :price="`$${item.priceUSD}`"
+      :promotion="item.discountLabel"
       :promo="item.promoLabel"
-      @click="goToProduct(item)" />
+      @click="goToProduct(item)"
+    />
   </div>
 </template>
 

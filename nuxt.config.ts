@@ -1,8 +1,27 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
+import iconCollections from './data/icon-subset.json';
 export default defineNuxtConfig({
   compatibilityDate: '2024-04-03',
   devtools: { enabled: true },
   components: true,
+  icon: {
+    serverBundle: {
+      collections:
+        iconCollections as unknown as import('@iconify/types').IconifyJSON[]
+    },
+    fallbackToApi: false
+  },
+  runtimeConfig: {
+    contentSource: process.env.VERCEL_ENV === 'preview' ? 'sanity' : 'snapshot',
+    sanityProjectId: 'co43qwht',
+    sanityDataset: 'staging'
+  },
+  typescript: {
+    tsConfig: {
+      exclude: ['../studio/**'],
+      compilerOptions: { allowImportingTsExtensions: true }
+    }
+  },
   css: ['~/assets/scss/main.scss'],
 
   image: {
@@ -19,7 +38,11 @@ export default defineNuxtConfig({
       },
       title: 'Nike Clone',
       meta: [
-        { name: 'description', content: 'Website created as a personal project, intended to be a clone of the Nike website.' }
+        {
+          name: 'description',
+          content:
+            'Website created as a personal project, intended to be a clone of the Nike website.'
+        }
       ],
       link: [
         {
@@ -54,7 +77,5 @@ export default defineNuxtConfig({
   },
 
   modules: ['@nuxt/icon', '@nuxt/image', '@vercel/analytics'],
-  plugins: [
-    '~/plugins/pinia.js'
-  ]
-})
+  plugins: ['~/plugins/pinia.js']
+});

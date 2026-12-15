@@ -18,7 +18,7 @@ O Nike Vibe Shop é uma aplicação web desenvolvida com Nuxt.js para proporcion
 - Marquem produtos como favoritos para fácil acesso posterior.
 - Utilizem filtros avançados para refinar a busca por produtos com base em categorias, preços, cores, tamanhos, e mais.
 
-A aplicação utiliza a **Pinia** para gerenciamento de estado, garantindo que os dados do carrinho de compras e dos filtros sejam mantidos de forma consistente. Além disso, integra a **Axios** para realizar requisições HTTP e obter dados dos produtos de forma dinâmica.
+A aplicação utiliza a **Pinia** para gerenciamento de estado, garantindo que os dados do carrinho de compras e dos filtros sejam mantidos de forma consistente. O catálogo usa a API Nuxt com conteúdo Sanity e fallback local independente do CMS; os arquivos de mídia continuam no Cloudinary.
 
 ## ⚙️ Funcionalidades
 
@@ -35,7 +35,7 @@ Aqui estão as principais tecnologias utilizadas neste projeto:
 - **Nuxt.js:** Framework JavaScript para construção da interface de usuário.
 - **Vue Router:** Gerenciamento de rotas para navegação entre páginas.
 - **Pinia:** Biblioteca para gerenciamento de estado.
-- **Axios:** Cliente HTTP para requisições de dados.
+- **Sanity:** CMS para catálogo demonstrativo; Cloudinary para mídia original.
 - **Sass:** Pré-processador CSS para estilização.
 
 ## 🛠️ Instalação
@@ -101,3 +101,8 @@ Este projeto está licenciado sob a Licença MIT - veja o arquivo [LICENSE](LICE
 
 ## ☎️ Contato
 Desenvolvido por [Rodrigo Rodrigues](https://github.com/RodrigoRodrigues-Dev). Entre em contato por 📧 [rodrigorodriguesdevcontato@gmail.com](mailto:rodrigorodriguesdevcontato@gmail.com)
+
+
+## Migração do catálogo
+
+Consulte [recovery/README.md](recovery/README.md) para fontes, campos recuperados/reconstruídos, pendências, testes, homologação e rollback.

@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-14",
+  "cloudinary": "dbs7ev5az",
+  "folder": "Nike Clone/Products",
+  "assetCount": 361,
+  "http200ImageCount": 361,
+  "verification": "HEAD original versioned public delivery URLs; 16 main images GET and visually matched 12 historic screenshot cards",
+  "assetGroups": {
+    "01": 5,
+    "02": 27,
+    "03": 64,
+    "04": 12,
+    "05": 24,
+    "06": 26,
+    "07": 9,
+    "08": 50,
+    "09": 16,
+    "10": 8,
+    "11": 36,
+    "12": 18,
+    "13": 26,
+    "14": 7,
+    "15": 7,
+    "16": 26
+  }
+}

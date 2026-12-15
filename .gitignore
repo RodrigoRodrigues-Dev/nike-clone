@@ -22,3 +22,9 @@ logs
 .env
 .env.*
 !.env.example
+
+# Studio / test outputs
+studio/.sanity/
+studio/.env*
+cypress/screenshots/
+cypress/videos/

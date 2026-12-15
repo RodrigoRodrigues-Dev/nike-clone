@@ -2,9 +2,8 @@
 
 describe('Home Page', () => {
   beforeEach(() => {
-    cy.intercept('GET', '**/products').as('getProducts');
+    cy.request('/api/products').its('body.products').should('have.length.greaterThan', 0);
     cy.visit('/');
-    cy.wait('@getProducts');
   });
 
   it('should display the main banner on the home page', () => {

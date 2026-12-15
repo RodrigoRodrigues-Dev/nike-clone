@@ -2,9 +2,8 @@
 
 describe('Product Filters', () => {
   beforeEach(() => {
-    cy.intercept('GET', '**/products').as('getProducts');
+    cy.request('/api/products').its('body.products').should('have.length.greaterThan', 0);
     cy.visit('/Releases');
-    cy.wait('@getProducts');
   });
 
   it('applies category filter and updates product grid', () => {

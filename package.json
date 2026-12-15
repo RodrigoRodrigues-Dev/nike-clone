@@ -9,13 +9,17 @@
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
     "cypress:web": "cypress open",
-    "cypress:headless": "cypress run --browser electron"
+    "cypress:headless": "cypress run --browser electron",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "lint": "eslint app.vue components composables pages stores data",
+    "typecheck": "nuxt typecheck",
+    "test:http": "node tests/http-smoke.mjs",
+    "test:e2e": "node tests/preview.e2e.mjs"
   },
   "dependencies": {
     "@nuxt/icon": "^1.7.2",
     "@nuxt/image": "^1.11.0",
     "@vercel/analytics": "^2.0.1",
-    "axios": "^1.7.7",
     "cypress": "^14.5.1",
     "lodash.debounce": "^4.0.8",
     "nuxt": "^3.14.159",
@@ -26,13 +30,25 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.22.0",
+    "@iconify-json/clarity": "^1.2.4",
+    "@iconify-json/fa6-solid": "^1.2.4",
     "@iconify-json/ic": "^1.2.1",
+    "@iconify-json/material-symbols": "^1.2.103",
+    "@iconify-json/material-symbols-light": "^1.2.104",
+    "@iconify-json/mdi": "^1.2.3",
+    "@iconify-json/mi": "^1.2.2",
+    "@iconify-json/mingcute": "^1.2.10",
+    "@iconify-json/solar": "^1.2.18",
+    "@iconify-json/tdesign": "^1.2.20",
     "eslint": "^9.22.0",
     "eslint-config-prettier": "^10.1.1",
     "eslint-plugin-prettier": "^5.2.3",
     "eslint-plugin-vue": "^10.0.0",
     "globals": "^16.0.0",
+    "playwright-core": "^1.66.0",
     "prettier": "3.5.3",
-    "sass-embedded": "^1.80.6"
+    "sass-embedded": "^1.80.6",
+    "typescript": "^5.9.3",
+    "vue-tsc": "^2.2.12"
   }
 }

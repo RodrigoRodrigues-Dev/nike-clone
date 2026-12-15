@@ -1,6 +1,6 @@
 <!-- eslint-disable vue/multi-word-component-names -->
 <template>
-  <client-only>
+  <div>
     <div class="product-view">
       <!-- Gallery Section -->
       <div class="product-view__gallery">
@@ -45,6 +45,9 @@
         <h2 class="product-view__name">{{ productStore.name }}</h2>
         <span class="product-view__subtitle">{{ productStore.subTitle }}</span>
         <span class="product-view__price">{{ `$${productStore.price}` }}</span>
+        <small
+          >Demo catalog · archived price · reconstructed availability</small
+        >
         <span class="product-view__promotion">{{
           productStore.discountLabel
         }}</span>
@@ -84,7 +87,7 @@
           </div>
         </div>
         <span class="product-view__size-guide-notice"
-          >Fits large; we recommend ordering a half size down</span
+          >Sizes are for this demonstration only</span
         >
 
         <!-- Sizes Section -->
@@ -152,11 +155,17 @@
             {{ productStore.description }}
           </span>
           <ul class="product-view__description-list">
-            <li class="product-view__description-colors">
+            <li
+              v-if="productStore.colorDescription"
+              class="product-view__description-colors"
+            >
               <div class="circle"></div>
               Shown: {{ productStore.colorDescription }}
             </li>
-            <li class="product-view__description-style">
+            <li
+              v-if="productStore.styleCode"
+              class="product-view__description-style"
+            >
               <div class="circle"></div>
               Style: {{ productStore.styleCode }}
             </li>
@@ -167,7 +176,7 @@
 
     <LayoutProductHighlight />
     <CommonPopupItem />
-  </client-only>
+  </div>
 </template>
 
 <script setup>
@@ -176,13 +185,30 @@ definePageMeta({
   layout: 'custom'
 });
 
-import { ref, computed } from 'vue';
+import { ref, computed, watch } from 'vue';
+import { findProduct } from '~/shared/product-catalog';
+import { useRoute, useNuxtData, createError } from '#imports';
 import { useProductStore } from '@/stores/productStore';
 import { useFavoriteStore } from '~/stores/favoriteStore';
 import { useCart } from '~/composables/useCart';
 
 const productStore = useProductStore();
 const favoriteStore = useFavoriteStore();
+const route = useRoute();
+const { data: catalog } = useNuxtData('nike-catalog');
+const currentProduct = computed(() =>
+  findProduct(
+    catalog.value?.products || [],
+    String(route.params.name || ''),
+    typeof route.query.product === 'string' ? route.query.product : null
+  )
+);
+if (!currentProduct.value)
+  throw createError({
+    statusCode: catalog.value?.authoritative ? 404 : 503,
+    statusMessage: 'Product unavailable'
+  });
+productStore.setProductProperties(currentProduct.value);
 const { sizeSelect, activeSize, indexImage, productAdd, addToCart } = useCart();
 const mainImageStart = ref(productStore.mainImage?.[0] || null);
 const mainImage = ref(productStore.mainImage?.[0] || null);
@@ -271,6 +297,18 @@ const updateMarkeHeartProduct = () => {
   }
 };
 
+watch(currentProduct, (product) => {
+  if (!product) return;
+  productStore.setProductProperties(product);
+  const image = productStore.mainImage?.[0] || null;
+  mainImage.value = image;
+  mainImageStart.value = image;
+  activeThumbnail.value = image;
+  indexImage.value = 0;
+  activeSize.value = '';
+  productAddFav.value = false;
+  updateMarkeHeartProduct();
+});
 updateMarkeHeartProduct();
 </script>
 

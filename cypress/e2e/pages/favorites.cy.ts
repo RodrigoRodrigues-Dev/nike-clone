@@ -4,9 +4,8 @@ describe('Favorites', () => {
   beforeEach(() => {
     cy.clearCookies();
     cy.clearLocalStorage();
-    cy.intercept('GET', '**/products').as('getProducts');
+    cy.request('/api/products').its('body.products').should('have.length.greaterThan', 0);
     cy.visit('/Releases');
-    cy.wait('@getProducts');
     cy.addFirstProductToFavorite();
   });
 

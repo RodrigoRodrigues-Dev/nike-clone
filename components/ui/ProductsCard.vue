@@ -4,7 +4,7 @@
       provider="cloudinary"
       format="webp"
       :src="mainImage"
-      alt="NikeCourt Zoom Vapor Cage 4 Rafa"
+      :alt="title"
       class="product-card__image"
     />
 

@@ -45,7 +45,7 @@ export const filterGroup = [
       { name: 'Yellow', colorCode: '#FED533' }
     ]
   },
-  { title: 'Brand', group: ['Nike Sportswear'] },
+  { title: 'Brand', group: ['Nike Sportswear', 'Nike', 'Jordan'] },
   {
     title: 'Sports & Activities',
     group: ['Lifestyle', 'Training & Gym', 'Tennis']
