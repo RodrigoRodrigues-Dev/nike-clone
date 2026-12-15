@@ -12,11 +12,11 @@
 
 ## Operação
 
-Sanity exclusivo `co43qwht` (organização Rodrigo Rodrigues) com datasets públicos `staging` e `production`, 2/2 dentro do Free. Tela de plano informa Growth Trial a US$0 e downgrade automático para Free; não contratar upgrades. Studio apontado exclusivamente para staging.
+Sanity exclusivo `co43qwht` (organização Rodrigo Rodrigues) com datasets públicos `staging` e `production`, 2/2 dentro do Free. Tela de plano informa Growth Trial a US$0 e downgrade automático para Free; não contratar upgrades. Studio com workspaces `/staging` e `/production`, cada um ligado a seu dataset, importador limitado ao workspace e confirmação explícita para produção.
 
 `python recovery/build-catalog.py` recria o snapshot a partir da evidência e IDs. `content-fallback/products.json` contém 12 registros, 36 variações e 295 referências de mídia; nomes/preços históricos, dados restantes explicitamente de demonstração. Os 66 assets de grupos pendentes permanecem no inventário. Fallback independe do CMS, mas usa mídia Cloudinary, não replica ~700 MB no GitHub.
 
-Nuxt usa API própria `/api/products` via SSR, valida contrato e volta ao snapshot se Sanity falhar, estiver vazio, parcial ou incoerente. `NUXT_CONTENT_SOURCE=sanity NUXT_SANITY_PROJECT_ID=co43qwht NUXT_SANITY_DATASET=staging` no preview. O Pinia continua para filtros/busca/carrinho/favoritos. Detalhes consultam a URL e usam `?product=<id>` para títulos duplicados; a rota legada `/Releases/[name]` continua com a primeira correspondência determinística. A importação autenticada do Studio cria somente IDs ausentes e nunca escreve production. Preview X-Robots-Tag noindex.
+Nuxt usa API própria `/api/products` via SSR, valida contrato e volta ao snapshot se Sanity falhar, estiver vazio, parcial ou incoerente. Vercel preview usa `staging` e production usa `production` por padrão; local usa snapshot (sobrescrevível por `NUXT_CONTENT_SOURCE`, `NUXT_SANITY_PROJECT_ID`, `NUXT_SANITY_DATASET`). O Pinia continua para filtros/busca/carrinho/favoritos. Detalhes consultam a URL e usam `?product=<id>` para títulos duplicados; a rota legada `/Releases/[name]` continua com a primeira correspondência determinística. A importação autenticada do Studio cria somente IDs ausentes na origem selecionada e validada. Preview X-Robots-Tag noindex.
 
 Validação: `npm ci`, `npm run lint`, `npm run typecheck`, `npm test`, `npm run build`, `npm run test:http`; Studio separado `cd studio && npm ci && npm run typecheck && npm run build`. Rollback de conteúdo: fixar `NUXT_CONTENT_SOURCE=snapshot` e redeploy da versão migrada. Nenhum token no frontend/repositório. Não publicar produção até revisão da homologação e autorização de Rodrigo.
 

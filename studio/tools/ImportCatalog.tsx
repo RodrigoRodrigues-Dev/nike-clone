@@ -31,18 +31,20 @@ function documentPayload() {
     }
   }));
 }
-export function ImportCatalog() {
+function CatalogImporter({ dataset }: { dataset: 'staging' | 'production' }) {
   const client = useClient({ apiVersion: '2025-05-15' }).withConfig({
     perspective: 'published',
     useCdn: false
   });
   const allowed =
     client.config().projectId === 'co43qwht' &&
-    client.config().dataset === 'staging';
+    client.config().dataset === dataset;
+  const production = dataset === 'production';
+  const [confirmed, setConfirmed] = useState(false);
   const [busy, setBusy] = useState(false),
     [result, setResult] = useState('');
   async function run() {
-    if (!allowed || busy) return;
+    if (!allowed || busy || (production && !confirmed)) return;
     setBusy(true);
     setResult('Validando catálogo…');
     try {
@@ -83,11 +85,14 @@ export function ImportCatalog() {
   }
   return (
     <main style={{ maxWidth: 700, margin: '32px auto', padding: 24 }}>
-      <h1>Importar catálogo Nike — homologação</h1>
+      <h1>
+        Importar catálogo Nike — {production ? 'PRODUÇÃO' : 'homologação'}
+      </h1>
       <p>
         12 registros de demonstração com nomes e preços históricos comprovados,
         URLs Cloudinary originais e dados de disponibilidade reconstruídos.
-        Grupos 13–16 pendentes sem preços inventados. Nunca grava em production.
+        Grupos 13–16 pendentes sem preços inventados. Escreve exclusivamente no
+        dataset {dataset}, sem sobrescrever documentos existentes.
       </p>
       <ol>
         {snapshot.map((p) => (
@@ -97,10 +102,34 @@ export function ImportCatalog() {
           </li>
         ))}
       </ol>
-      <button type="button" disabled={!allowed || busy} onClick={run}>
-        {busy ? 'Importando…' : 'Importar 12 produtos aprovados'}
+      {production && (
+        <label style={{ display: 'block', marginBottom: 16 }}>
+          <input
+            type="checkbox"
+            checked={confirmed}
+            onChange={(e) => setConfirmed(e.target.checked)}
+          />{' '}
+          Confirmo a importação dos 12 produtos aprovados no dataset production.
+        </label>
+      )}
+      <button
+        type="button"
+        disabled={!allowed || busy || (production && !confirmed)}
+        onClick={run}
+      >
+        {busy
+          ? 'Importando…'
+          : production
+            ? 'Importar 12 produtos em PRODUÇÃO'
+            : 'Importar 12 produtos aprovados'}
       </button>
       <p role="status">{result}</p>
     </main>
   );
+}
+export function ImportCatalog() {
+  return <CatalogImporter dataset="staging" />;
+}
+export function ImportProductionCatalog() {
+  return <CatalogImporter dataset="production" />;
 }

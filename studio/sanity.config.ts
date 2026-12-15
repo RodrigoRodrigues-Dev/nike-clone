@@ -1,19 +1,39 @@
 import { defineConfig } from 'sanity';
 import { structureTool } from 'sanity/structure';
 import { schemaTypes } from './schemaTypes';
-import { ImportCatalog } from './tools/ImportCatalog';
-export default defineConfig({
-  name: 'nike-staging',
-  title: 'Nike Clone — homologação',
+import { ImportCatalog, ImportProductionCatalog } from './tools/ImportCatalog';
+const common = {
   projectId: 'co43qwht',
-  dataset: 'staging',
   plugins: [structureTool()],
-  schema: { types: schemaTypes },
-  tools: [
-    {
-      name: 'import-catalog',
-      title: 'Importar catálogo',
-      component: ImportCatalog
-    }
-  ]
-});
+  schema: { types: schemaTypes }
+};
+export default defineConfig([
+  {
+    ...common,
+    name: 'nike-staging',
+    basePath: '/staging',
+    title: 'Nike Clone — homologação',
+    dataset: 'staging',
+    tools: [
+      {
+        name: 'import-catalog',
+        title: 'Importar catálogo',
+        component: ImportCatalog
+      }
+    ]
+  },
+  {
+    ...common,
+    name: 'nike-production',
+    basePath: '/production',
+    title: 'Nike Clone — PRODUÇÃO',
+    dataset: 'production',
+    tools: [
+      {
+        name: 'import-catalog',
+        title: 'Importar catálogo de produção',
+        component: ImportProductionCatalog
+      }
+    ]
+  }
+]);

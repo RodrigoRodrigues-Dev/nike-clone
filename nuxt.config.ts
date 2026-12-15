@@ -1,5 +1,6 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 import iconCollections from './data/icon-subset.json';
+const vercelEnv = process.env.VERCEL_ENV;
 export default defineNuxtConfig({
   compatibilityDate: '2024-04-03',
   devtools: { enabled: true },
@@ -12,9 +13,12 @@ export default defineNuxtConfig({
     fallbackToApi: false
   },
   runtimeConfig: {
-    contentSource: process.env.VERCEL_ENV === 'preview' ? 'sanity' : 'snapshot',
+    contentSource:
+      vercelEnv === 'preview' || vercelEnv === 'production'
+        ? 'sanity'
+        : 'snapshot',
     sanityProjectId: 'co43qwht',
-    sanityDataset: 'staging'
+    sanityDataset: vercelEnv === 'production' ? 'production' : 'staging'
   },
   typescript: {
     tsConfig: {
